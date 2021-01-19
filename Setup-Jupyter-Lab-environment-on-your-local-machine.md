@@ -4,7 +4,7 @@
 2. Run Anaconda Installer.exe with default options
 3. Search "Anaconda" in Windows Search then you will get 2 options as following:
    I. (Recommended) Anaconda Prompt (anaconda3) is command prompt that activate base environment of Anaconda which already includes scikit-learn, numpy, scipy, Jupyter ... and more.
-      [[images/finish.jpg|alt=AnacondaPrompt]]
+      [[https://github.com/TChotibut/ml-for-physical-scientists/blob/main/images/SearchAnacondaPrompt.png|alt=AnacondaPrompt]]
    II. Anaconda Navigator which is GUI base to easily search & navigate packages, you can launch JupyterLab or JupyterNotebook from here too.
 4. click Anaconda prompt (may be you can pin on taskbar for accessibility)
    it will launch us to our user home directory which is full of directories like Desktop, Downloads, Documents, and so on.
