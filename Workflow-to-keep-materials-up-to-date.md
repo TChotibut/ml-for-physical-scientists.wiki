@@ -10,7 +10,7 @@ nbgitpuller สร้างขึ้นโดยมี assumption ว่า จ�
 pip install nbgitpuller
 jupyter lab
 ```
-2. เมื่อเปิด jupyter lab หรือ เข้าหน้า jupyter hub ที่ login แล้ว ให้ click link update ในหน้าแรกของ course ตามภาพด้านล่าง<br/>
+2. เมื่อเปิด jupyter lab หรือ jupyter hub (chics hub) ที่ login แล้ว ให้ click link update ในหน้าแรกของ course ตามภาพด้านล่าง<br/>
     [[https://github.com/TChotibut/ml-for-physical-scientists/blob/main/images/nbgitpullers.jpg|alt=nbgitpuller|width=1000px]]<br/><br/>
    จากนั้น link จะทำการ pull materials และ redirect ไปยัง jupyter lab หรือ jupyter hub ที่เปิดอยู่<br/><br/>
     [[https://github.com/TChotibut/ml-for-physical-scientists/blob/main/images/nbgitpullerLoading.png|alt=nbgitpullerLoading|width=500px]]<br/><br/>
