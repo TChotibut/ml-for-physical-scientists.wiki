@@ -20,9 +20,12 @@ jupyter lab
 [[https://github.com/TChotibut/ml-for-physical-scientists/blob/main/images/launch_anaconda_prompt.png|alt=launch_anaconda_prompt | width=1000px]]<br/>
 5. there you Go! Jupyter lab at http://localhost:8888 <br/>
 6. Happy Jupyting! :))
+<br/>
 
 ### References:
 1. [Jupyter lab via Anaconda using command prompt](https://mycarta.wordpress.com/2019/07/09/from-zero-to-jupyterlab-pro-on-windows-10/)
 2. [Jupyter lab on Window Subsystem Linux (WSL2)](https://davidbailey.codes/blog/2020-07-10-setting-up-jupyterlab-on-windows-10)
 
 ***Linux จะลงคล้ายๆ ข้อ 2 ตอนท้ายๆ นะครับ แต่ encourage ให้ลงเป็น virtual environment ผ่าน Anaconda / miniconda3 ให้ใช้งานง่าย package ไม่ตีกันครับ
+<hr/>
+[[Next: 3. Workflow to keep materials up to date|Workflow to keep materials up to date]]
