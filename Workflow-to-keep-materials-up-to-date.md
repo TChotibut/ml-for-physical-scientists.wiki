@@ -21,8 +21,8 @@ jupyter lab
    [[https://github.com/TChotibut/ml-for-physical-scientists/blob/main/images/setting1.jpg|alt=setting1|width=800px]] <br/><br/>
    4.2 จากนั้น เลือก Document Manager แก้ไข Setting users ให้ defaultViewers.markdown = "Markdown Preview" แล้วกด save  <br/><br/>
    [[https://github.com/TChotibut/ml-for-physical-scientists/blob/main/images/setting2.jpg|alt=setting2|width=800px]] <br/><br/>
-5. กลับสู่หน้า README.md จะพบว่า เมื่อกดเปิดใหม่ หรือ ทำการ pull ในครั้งใหม่จะ markdown ใน mode Preview ไม่ใช่ editor แล้ว <br/>
-   หากแก้ code การบ้าน หรือ material จนเละแล้ว อยากกลับไปสู่จุดเริ่มต้น ให้ delete file นั้นๆ และกด update link นะครับ
+5. กลับสู่หน้า README.md จะพบว่า เมื่อกดเปิดใหม่ หรือ ทำการ pull ในครั้งใหม่จะเป็น markdown ใน mode Preview ไม่ใช่ editor แล้ว <br/>
+   ***หากเราแก้ code การบ้าน หรือ material ซักพัก จนเละแล้ว อยากกลับไปสู่จุดเริ่มต้น ให้ delete file นั้นๆ และกด update link นะครับ
    [[https://github.com/TChotibut/ml-for-physical-scientists/blob/main/images/finish.jpg|alt=finish|width=1000px]] <br/><br/>
 6. Happy Jupyting! :))
  
