@@ -1,17 +1,36 @@
 ----------------------------------------------------------
+เราจะใช้ plugin [nbgitpuller](https://jupyterhub.github.io/nbgitpuller/) ในการ pull materials จาก repository นี้ลงบน jupyter ทั้งบน local และ บน jupyterhub ในอนาคตนะครับ
 
-## Workflow for keep your content update to date with this repos
-# สำหรับการ pull materials จะแนะนำเป็น 
-nbgitpuller นะครับ เพื่อสะดวกต่อการ pull และ update content รวมถึงหากเราแก้ notebook แล้ว update เรื่อยๆ นะครับ จะไม่ตีกันอย่างการใช้ git clone ตรงๆ นะครับ
-ref: https://jupyterhub.github.io/nbgitpuller/index.html#
-***การ install และใช้งานเบื้องต้นมีดังนี้ครับ 
->pip install nbgitpuller
->jupyter lab
+nbgitpuller สร้างขึ้นโดยมี assumption ว่า จะเกิดการแก้ไข ทั้งฝั่ง instructor และ students ไปพร้อมๆ กันโดย instructor update เนื้อหาของคอร์ส และ ผู้เรียน pull notebook มาทั้งเพื่อลองรัน ลองเล่นบน materials โดยตรง หรือเพื่อทำการบ้านเขียน code <br/>
+    โดยถ้ามีการ pull materials & homeworks มาใหม่ nbgitpuller จะ merge ให้อัตโนมัติ โดยยึดหลักว่าสิ่งที่ผู้เรียนแก้สำคัญที่สุด จะไม่มีการ merge ทับ
 
-จากนั้น กดคลิก url ด้านล่างนี้ เค้าจะ redirect เราไปยัง jupyterlab ที่เราเปิดอยู่ครับ (ถ้า port ไม่ตรง redirect ไม่ได้สามารถแก้จาก link ด้านล่างแล้วคลิก ที่ลิ้งค์อีกครั้งนะครับ)
-http://localhost:8888/git-pull?repo=https%3A%2F%2Fgithub.com%2FTChotibut%2Fml-for-physical-scientists&urlpath=lab%2Ftree%2Fml-for-physical-scientists%2FREADME.md&branch=main
+### โดย workflow การ pull materials ตลอดทั้ง course จะเป็น One-click update ดังนี้
+1. ติดตั้ง nbgitpuller ด้วยคำสั่ง pip จากนั้นเปิด jupyter lab
+```
+pip install nbgitpuller
+jupyter lab
+```
+2. เมื่อเปิด jupyter lab หรือ เข้าหน้า jupyter hub ที่ login แล้ว ให้ click link update ในหน้าแรกของ course ตามภาพด้านล่าง<br/>
+    [[https://github.com/TChotibut/ml-for-physical-scientists/blob/main/images/nbgitpullers.jpg|alt=nbgitpuller|width=1000px]]<br/><br/>
+   จากนั้น link จะทำการ pull materials และ redirect ไปยัง jupyter lab หรือ jupyter hub ที่เปิดอยู่<br/><br/>
+    [[https://github.com/TChotibut/ml-for-physical-scientists/blob/main/images/nbgitpullerLoading.png|alt=nbgitpullerLoading|width=500px]]<br/><br/>
+   เมื่อ pull เสร็จจะเป็นตามภาพด้านล่า้งในครั้งแรก ด้วยหน้า README ของ repo ใน edit mode<br/><br/>
+    [[https://github.com/TChotibut/ml-for-physical-scientists/blob/main/images/markdownWithoutPreview.png|alt=markdownWithoutPreview|width=600px]]<br/><br/>
+4. แก้ setting เกี่ยวกับ Markdown เล็กน้อยเพื่อให้สะดวกในการกด update ในครั้งถัดไป ดังนี้<br/>
+   4.1 เลือก Settings -> Advanced Settings Editor <br/><br/>
+   [[https://github.com/TChotibut/ml-for-physical-scientists/blob/main/images/setting1.jpg|alt=setting1|width=800px]] <br/><br/>
+   4.2 จากนั้น เลือก Document Manager แก้ไข Setting users ให้ defaultViewers.markdown = "Markdown Preview" แล้วกด save  <br/><br/>
+   [[https://github.com/TChotibut/ml-for-physical-scientists/blob/main/images/setting2.jpg|alt=setting2|width=800px]] <br/><br/>
+5. กลับสู่หน้า README.md จะพบว่า เมื่อกดเปิดใหม่ หรือ ทำการ pull ในครั้งใหม่จะ markdown ใน mode Preview ไม่ใช่ editor แล้ว <br/>
+   หากแก้ code การบ้าน หรือ material จนเละแล้ว อยากกลับไปสู่จุดเริ่มต้น ให้ delete file นั้นๆ และกด update link นะครับ
+   [[https://github.com/TChotibut/ml-for-physical-scientists/blob/main/images/finish.jpg|alt=finish|width=1000px]] <br/><br/>
+6. Happy Jupyting! :))
+ 
 
-https://stackoverflow.com/questions/57843695/jupyter-notebook-gives-error-could-not-open-static-file-on-macos
+*** สำหรับการสร้าง link nbgitpuller จะมี [link generator](https://jupyterhub.github.io/nbgitpuller/link.html) <br/>
+*** ในส่วนท้ายสุด ของ README.md หน้าแรกของ course จะมี extra link ของ Quantum machine learning edX course ของอาจารย์ Peter Wittek ที่มี exercises และ assignments ที่น่าสนใจนะครับ
+
+### Trouble shooting:
+1. [Error could not open static file on mac] <br/>
+https://stackoverflow.com/questions/57843695/jupyter-notebook-gives-error-could-not-open-static-file-on-macos <br/>
 https://github.com/jupyter/notebook/issues/4810
-
-http://localhost:8888/git-pull?repo=https%3A%2F%2Fgithub.com%2FTChotibut%2Fml-for-physical-scientists&urlpath=lab%2Fworkspaces%2Fauto-8%2Ftree%2Fml-for-physical-scientists%2FREADME.md&branch=main
