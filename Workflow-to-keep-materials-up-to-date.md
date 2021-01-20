@@ -34,3 +34,5 @@ jupyter lab
 1. [Error could not open static file on mac] <br/>
 https://stackoverflow.com/questions/57843695/jupyter-notebook-gives-error-could-not-open-static-file-on-macos <br/>
 https://github.com/jupyter/notebook/issues/4810
+2. [WinError 2] The system cannot find the file <br/>
+https://github.com/jupyter/notebook/issues/4079
